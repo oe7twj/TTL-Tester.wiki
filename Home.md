@@ -11,7 +11,7 @@ The Hardware is very simple and based on Arduino MEGA.
 
 
 
-### Nessecary Hardware:
+## Nessecary Hardware:## 
 
 * Arduino MEGA
 * Prototype Shield for Mega
@@ -21,7 +21,7 @@ The Hardware is very simple and based on Arduino MEGA.
 * optionally an P-FET and some resistors
 
 
-### DRAM Tester vom vom 8Bit-Museum.de
+## DRAM Tester vom vom 8Bit-Museum.de ##
 
 Alternativly to build the hardware yourself, you also can use the DRAM tester Revision 4.1 from 8Bit-Museum.de
 
