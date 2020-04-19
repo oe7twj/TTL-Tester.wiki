@@ -30,9 +30,9 @@ This DRAM Tester has same Hardware and can used as TTL tester without any modifi
 
 
 
-## Unterstützte TTL Chips
+## Supported TTL Chips
 
-Zur Zeit werden folgende Chips erkannt und getestet:
+Currently this chips are supported from the Arduino Sketch:
 
 <u>**14 Pin**</u>: 7400,7402,7408,7410,7414,7421,7430,7432,7474,7486,74125,74126,74164
 
@@ -44,7 +44,7 @@ Zur Zeit werden folgende Chips erkannt und getestet:
 
 <u>**20 Pin**</u>: 74541,74573
 
-
+The TTL Tester Software is table driven. You can simply extend the list of supported devices by yourself.
 
 
 
